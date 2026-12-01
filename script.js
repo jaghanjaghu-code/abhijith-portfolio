@@ -1,8 +1,7 @@
 const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-// 1. Opening Slate Curtain with Animated FPS Counter
+// 1. Opening Slate Curtain with Unhurried Readable Timing
 const introCurtain = document.getElementById("introCurtain");
-const introFps = document.getElementById("introFps");
 const heroSection = document.getElementById("page-0");
 
 const finishIntro = () => {
@@ -17,14 +16,7 @@ const finishIntro = () => {
 if (reducedMotion) {
   finishIntro();
 } else {
-  let frame = 0;
-  const fpsTimer = setInterval(() => {
-    frame = Math.min(24, frame + 2);
-    if (introFps) introFps.textContent = `${String(frame).padStart(2, "0")} FPS`;
-    if (frame >= 24) clearInterval(fpsTimer);
-  }, 42);
-
-  const launch = () => setTimeout(finishIntro, 640);
+  const launch = () => setTimeout(finishIntro, 2250);
   if (document.readyState === "loading") {
     window.addEventListener("DOMContentLoaded", launch);
   } else {

@@ -75,7 +75,7 @@ video {
   display: grid;
   place-items: center;
   clip-path: inset(0 0 0 0);
-  transition: clip-path 1s var(--ease-curtain), opacity 0.4s ease 0.75s, visibility 1s;
+  transition: clip-path 1.25s var(--ease-curtain), opacity 0.45s ease 0.95s, visibility 1.25s;
   will-change: clip-path;
 }
 
@@ -89,35 +89,50 @@ video {
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 12px;
+  gap: 14px;
   text-align: center;
 }
 
 .intro-curtain__meta {
   display: flex;
-  gap: 18px;
+  justify-content: center;
   font-family: var(--font-mono);
-  font-size: 10px;
-  letter-spacing: 0.24em;
-  opacity: 0.65;
+  font-size: 11px;
+  letter-spacing: 0.34em;
+  opacity: 0;
+  animation: slateTextIn 0.9s var(--ease-expo) 0.12s forwards;
 }
 
 .intro-curtain__name {
   font-family: var(--font-display);
   font-size: clamp(2.2rem, 5.2vw, 56px);
   letter-spacing: 0.08em;
+  opacity: 0;
+  animation: slateTextIn 1.05s var(--ease-expo) 0.28s forwards;
 }
 
 .intro-curtain__role {
   font-family: var(--font-mono);
   font-size: 10px;
   letter-spacing: 0.26em;
-  opacity: 0.55;
+  opacity: 0;
+  animation: slateTextIn 1s var(--ease-expo) 0.46s forwards;
+}
+
+@keyframes slateTextIn {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 14px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
 }
 
 .intro-curtain__bar {
-  margin-top: 6px;
-  width: 200px;
+  margin-top: 8px;
+  width: 220px;
   height: 1px;
   background: rgba(237, 236, 237, 0.2);
   overflow: hidden;
@@ -129,7 +144,7 @@ video {
   width: 100%;
   background: #edeced;
   transform-origin: left;
-  animation: slateLoad 0.62s var(--ease-expo) forwards;
+  animation: slateLoad 2.05s cubic-bezier(0.22, 1, 0.36, 1) 0.1s both;
 }
 
 @keyframes slateLoad {
