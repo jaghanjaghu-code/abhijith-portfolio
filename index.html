@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abhijith Somaraj — Video Editor &amp; Director</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,700;1,400&family=Italiana&family=JetBrains+Mono:wght@400;500&family=Lora:ital,wght@0,400;0,500;1,400&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="is-loading">
+  <!-- Subtle 35mm Celluloid Film Grain -->
+  <div class="film-grain" aria-hidden="true"></div>
+
+  <!-- GPU-Accelerated Custom Viewfinder Cursor -->
+  <div class="custom-cursor" id="customCursor" aria-hidden="true">
+    <span class="cursor-dot"></span>
+    <span class="cursor-ring"></span>
+    <span class="cursor-label">PLAY</span>
+  </div>
+
+  <!-- Theatrical Opening Slate Curtain -->
+  <div class="intro-curtain" id="introCurtain" aria-hidden="true">
+    <div class="intro-curtain__aperture">
+      <div class="intro-curtain__inner">
+        <div class="intro-curtain__meta">
+          <span>REEL 2026</span>
+          <span id="introFps">00 FPS</span>
+        </div>
+        <span class="intro-curtain__name">ABHIJITH SOMARAJ</span>
+        <span class="intro-curtain__role">VIDEO EDITOR &amp; DIRECTOR</span>
+        <span class="intro-curtain__bar"><i></i></span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Floating Glass Cinema HUD -->
+  <header class="cinema-hud" id="cinemaHud">
+    <a href="#page-0" class="hud-brand" aria-label="Abhijith Somaraj Home">
+      <span class="hud-dot" aria-hidden="true"></span>
+      <span class="hud-monogram">A.S</span>
+      <span class="hud-tc" id="hudTimecode">00:00:00:00</span>
+    </a>
+
+    <nav class="hud-nav" aria-label="Portfolio sections">
+      <a href="#page-0" class="hud-pill is-active" data-scene="0">Intro</a>
+      <a href="#page-1" class="hud-pill" data-scene="1">Profile</a>
+      <a href="#page-2" class="hud-pill" data-scene="2">Works</a>
+      <a href="#page-3" class="hud-pill" data-scene="3">Reels</a>
+      <a href="#page-4" class="hud-pill" data-scene="4">Credits</a>
+      <a href="#page-5" class="hud-pill" data-scene="5">Contact</a>
+    </nav>
+
+    <div class="hud-right">
+      <span class="hud-availability">
+        <i aria-hidden="true"></i>Available ’26
+      </span>
+      <div class="hud-progress" aria-hidden="true">
+        <span class="hud-progress__fill" id="hudProgress"></span>
+      </div>
+    </div>
+  </header>
+
+  <main class="portfolio">
+    <!-- Section 0: Hero -->
+    <section id="page-0" class="band band--light" data-scene-section="0">
+      <div class="canvas hero">
+        <div class="hero__media-stack">
+          <div class="media-box hero__img-top reveal-curtain" data-parallax="26">
+            <img
+              src="assets/images/hero-top.jpg"
+              alt="Black and white curved concrete architecture with spire"
+            />
+            <span class="frame-tag">01A · ARCHITECTURE</span>
+          </div>
+          <div class="media-box hero__img-bottom reveal-curtain" data-parallax="-22" style="--delay: 0.14s">
+            <img
+              src="assets/images/hero-bottom.jpg"
+              alt="Black and white ribbed concrete staircase"
+            />
+            <span class="frame-tag">01B · PERSPECTIVE</span>
+          </div>
+        </div>
+
+        <div class="hero__content">
+          <div class="hero__top-meta reveal-up">
+            <span class="eyebrow">DIRECTOR’S CUT · EDITION 2026</span>
+            <span class="eyebrow">THIRUVANANTHAPURAM, IN</span>
+          </div>
+
+          <div class="hero__title-wrap">
+            <h1 class="display display--hero">
+              <span class="line-mask"><span class="line-inner" style="--delay: 0.06s">ABHIJITH</span></span>
+              <span class="line-mask"><span class="line-inner" style="--delay: 0.18s">SOMARAJ</span></span>
+            </h1>
+            <div class="hairline-draw" style="--delay: 0.3s"></div>
+            <p class="hero__tagline reveal-up" style="--delay: 0.34s">
+              Crafting rhythm, atmosphere, and story-driven visual narratives across narrative cinema &amp; commercial film.
+            </p>
+          </div>
+
+          <div class="hero__footer reveal-up" style="--delay: 0.42s">
+            <div class="hero__role-block">
+              <span class="micro-label">DISCIPLINE</span>
+              <p class="hero__subtitle">
+                Video<br />Editor, Director
+              </p>
+            </div>
+            <div class="hero__actions">
+              <a href="#page-2" class="ghost-pill magnetic">
+                <span>Selected Films</span>
+                <span class="ghost-pill__count">04</span>
+              </a>
+              <a href="#page-1" class="action-link action-link--light magnetic">
+                <span>WORK WITH ME</span>
+                <svg class="link-arrow" viewBox="0 0 16 16" aria-hidden="true">
+                  <path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Editorial Kinetic Strip -->
+    <div class="marquee-strip" aria-hidden="true">
+      <div class="marquee-track">
+        <span>NARRATIVE SHORT FILMS</span>
+        <span class="sep">✦</span>
+        <span>COMMERCIAL CUTS</span>
+        <span class="sep">✦</span>
+        <span>CINEMATIC REELS</span>
+        <span class="sep">✦</span>
+        <span>PACING &amp; RHYTHM</span>
+        <span class="sep">✦</span>
+        <span>VISUAL STORYTELLING</span>
+        <span class="sep">✦</span>
+        <span>NARRATIVE SHORT FILMS</span>
+        <span class="sep">✦</span>
+        <span>COMMERCIAL CUTS</span>
+        <span class="sep">✦</span>
+        <span>CINEMATIC REELS</span>
+        <span class="sep">✦</span>
+        <span>PACING &amp; RHYTHM</span>
+        <span class="sep">✦</span>
+        <span>VISUAL STORYTELLING</span>
+        <span class="sep">✦</span>
+      </div>
+    </div>
+
+    <!-- Section 1: About Me / Director Profile -->
+    <section id="page-1" class="band band--light" data-scene-section="1">
+      <div class="canvas about">
+        <div class="about__media-col">
+          <div class="media-box about__portrait reveal-curtain" data-parallax="20">
+            <img
+              src="assets/images/about-portrait.png"
+              alt="Black and white studio portrait of Abhijith Somaraj seated in a dark suit"
+            />
+            <div class="portrait-caption">
+              <span>ABHIJITH SOMARAJ · AGE 24</span>
+              <span>EDITOR / DIRECTOR</span>
+            </div>
+            <span class="sparkle-orbit" aria-hidden="true">✦</span>
+          </div>
+        </div>
+
+        <div class="about__content">
+          <div class="about__header">
+            <span class="eyebrow reveal-up">02 · PROFILE &amp; APPROACH</span>
+            <h2 class="display display--section">
+              <span class="line-mask"><span class="line-inner">ABOUT</span></span>
+              <span class="line-mask"><span class="line-inner" style="--delay: 0.12s">ME</span></span>
+            </h2>
+          </div>
+
+          <div class="about__bio reveal-up" style="--delay: 0.16s">
+            <blockquote class="about__manifesto">
+              “Every cut is a heartbeat — my goal is simple: make every project look and feel its absolute best.”
+            </blockquote>
+
+            <p>
+              I’m Abhijith Somaraj, a 24-year-old video editor with 5 years of
+              experience creating clean, engaging, and polished edits. I
+              specialize in turning raw footage into smooth, story-driven
+              visuals that connect with viewers.
+            </p>
+            <p>
+              I enjoy working across different styles — from commercials to
+              cinematic reels — and I’m always focused on delivering
+              high-quality work on time.
+            </p>
+
+            <div class="capabilities" aria-label="Core capabilities">
+              <span class="cap-tag">Narrative Editing</span>
+              <span class="cap-tag">Direction</span>
+              <span class="cap-tag">Commercial Reels</span>
+              <span class="cap-tag">Sound &amp; Pacing</span>
+            </div>
+
+            <div class="about__stats">
+              <div class="stat-chip">
+                <strong data-count-to="5" data-count-suffix="+">5+</strong>
+                <span>Years Craft</span>
+              </div>
+              <div class="stat-chip">
+                <strong data-count-to="4" data-count-suffix="">4</strong>
+                <span>Short Films</span>
+              </div>
+              <div class="stat-chip">
+                <strong>24 FPS</strong>
+                <span>Cinema Standard</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: My Works (Part 1) -->
+    <section id="page-2" class="band band--light works-section" data-scene-section="2">
+      <div class="canvas works-one">
+        <div class="works-one__left">
+          <div class="works-header">
+            <p class="eyebrow reveal-up">03 · SELECTED FILMOGRAPHY</p>
+            <h2 class="display display--section">
+              <span class="line-mask"><span class="line-inner">MY WORKS</span></span>
+            </h2>
+          </div>
+
+          <article class="work-card work-card--machette reveal-up" style="--delay: 0.1s">
+            <div
+              class="video-shell tilt-card"
+              role="button"
+              tabindex="0"
+              aria-label="View MACHETTE short film"
+              data-video-player
+              data-film-title="MACHETTE — Short Film"
+              data-film-src="assets/video/machette.mp4"
+              data-film-poster="assets/images/work-machette.png"
+              data-cursor="view"
+            >
+              <video
+                src="assets/video/machette.mp4"
+                poster="assets/images/work-machette.png"
+                playsinline
+                preload="metadata"
+              ></video>
+            </div>
+            <div class="caption-row">
+              <div>
+                <p class="work-caption">MACHETTE- shortfilm</p>
+                <span class="work-meta">NARRATIVE · EDITOR &amp; CUT</span>
+              </div>
+              <span class="caption-index">01</span>
+            </div>
+          </article>
+        </div>
+
+        <article class="work-card work-card--500 reveal-up" style="--delay: 0.18s">
+          <div
+            class="video-shell tilt-card"
+            role="button"
+            tabindex="0"
+            aria-label="View 500 short film"
+            data-video-player
+            data-film-title="500 — Short Film"
+            data-film-src="assets/video/500.mp4"
+            data-film-poster="assets/images/work-500.png"
+            data-cursor="view"
+          >
+            <video
+              src="assets/video/500.mp4"
+              poster="assets/images/work-500.png"
+              playsinline
+              preload="metadata"
+            ></video>
+          </div>
+          <div class="caption-row">
+            <div>
+              <p class="work-caption">500- shortfilm</p>
+              <span class="work-meta">DRAMA · VERTICAL STUDY</span>
+            </div>
+            <span class="caption-index">02</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Section 3: My Works (Part 2) -->
+    <section id="page-3" class="band band--light works-section" data-scene-section="3">
+      <div class="canvas works-two">
+        <article class="work-card work-card--perspective reveal-up">
+          <div
+            class="video-shell tilt-card"
+            role="button"
+            tabindex="0"
+            aria-label="View PERSPECTIVE short film"
+            data-video-player
+            data-film-title="PERSPECTIVE — Short Film"
+            data-film-src="assets/video/perspective.mp4"
+            data-film-poster="assets/images/work-perspective.png"
+            data-cursor="view"
+          >
+            <video
+              src="assets/video/perspective.mp4"
+              poster="assets/images/work-perspective.png"
+              playsinline
+              preload="metadata"
+            ></video>
+          </div>
+          <div class="perspective-caption-col">
+            <span class="caption-index">03 · NOCTURNE</span>
+            <p class="work-caption work-caption--lg">
+              PERSPECTIVE-<br />shortfilm
+            </p>
+            <span class="work-meta">DIALOGUE &amp; ATMOSPHERE</span>
+          </div>
+        </article>
+
+        <article class="work-card work-card--njan reveal-up" style="--delay: 0.16s">
+          <div
+            class="video-shell tilt-card"
+            role="button"
+            tabindex="0"
+            aria-label="View Njan Perfect short film"
+            data-video-player
+            data-film-title="Njan Perfect — Short Film"
+            data-film-src="assets/video/njan-perfect.mp4"
+            data-film-poster="assets/images/work-njan-perfect.png"
+            data-cursor="view"
+          >
+            <video
+              src="assets/video/njan-perfect.mp4"
+              poster="assets/images/work-njan-perfect.png"
+              playsinline
+              preload="metadata"
+            ></video>
+          </div>
+          <div class="njan-caption-wrap">
+            <p class="work-caption work-caption--sm">Njan Perfect- shortfilm</p>
+            <span class="work-meta">04 · CHARACTER STUDY</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Section 4: Experience & Education -->
+    <section id="page-4" class="band band--light" data-scene-section="4">
+      <div class="canvas resume">
+        <div class="media-box resume__photo reveal-curtain" data-parallax="18">
+          <img
+            src="assets/images/exp-camera.jpg"
+            alt="Black and white close-up of hands holding a cinema camera"
+          />
+          <span class="frame-tag">05 · BEHIND THE LENS</span>
+        </div>
+
+        <div class="resume__column">
+          <div class="resume__block">
+            <span class="eyebrow reveal-up">05 · PRODUCTION CREDITS</span>
+            <h2 class="display display--sub">
+              <span class="line-mask"><span class="line-inner">EXPERIENCE</span></span>
+            </h2>
+            <ul class="resume__list">
+              <li class="resume__item reveal-up" style="--delay: 0.08s">
+                <div class="resume__item-head">
+                  <h3>Centre for e-Content Development</h3>
+                  <span class="resume__tag">Current</span>
+                </div>
+                <p>2024–present · Video Production &amp; Editing</p>
+              </li>
+              <li class="resume__item reveal-up" style="--delay: 0.16s">
+                <div class="resume__item-head">
+                  <h3>Pixel toonz</h3>
+                  <span class="resume__tag">Studio</span>
+                </div>
+                <p>2024 · Post-Production &amp; Film Editing</p>
+              </li>
+            </ul>
+          </div>
+
+          <div class="resume__block">
+            <h2 class="display display--sub">
+              <span class="line-mask"><span class="line-inner">EDUCATION</span></span>
+            </h2>
+            <ul class="resume__list">
+              <li class="resume__item reveal-up" style="--delay: 0.08s">
+                <div class="resume__item-head">
+                  <h3>BA Economics</h3>
+                  <span class="resume__tag">Degree</span>
+                </div>
+                <p>2023 · Mar Ivanios College</p>
+              </li>
+              <li class="resume__item reveal-up" style="--delay: 0.16s">
+                <div class="resume__item-head">
+                  <h3>Film Editing</h3>
+                  <span class="resume__tag">Diploma</span>
+                </div>
+                <p>2024 · Pixel toonz</p>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: Get in Touch (Obsidian Spotlight Finale) -->
+    <section id="page-5" class="band band--dark" data-scene-section="5" data-dark-surface>
+      <div class="dark-spotlight" id="darkSpotlight" aria-hidden="true"></div>
+      <div class="canvas contact">
+        <div class="contact__column">
+          <div>
+            <p class="eyebrow eyebrow--dark reveal-up">06 · FINAL SCENE · COLLABORATIONS</p>
+            <h2 class="display display--section display--light">
+              <span class="line-mask"><span class="line-inner">GET IN</span></span>
+              <span class="line-mask"><span class="line-inner" style="--delay: 0.12s">TOUCH</span></span>
+            </h2>
+            <p class="contact__lead reveal-up" style="--delay: 0.16s">
+              Available for narrative short films, commercials, music videos &amp; creative direction.
+            </p>
+          </div>
+
+          <div class="contact__details reveal-up" style="--delay: 0.22s">
+            <div class="contact__email-group">
+              <h3 class="contact__label">Email:</h3>
+              <div class="email-actions">
+                <a class="contact__value" href="mailto:abhijithsomaraj6@gmail.com">
+                  abhijithsomaraj6@gmail.com
+                </a>
+                <button
+                  type="button"
+                  class="copy-btn"
+                  id="copyEmailBtn"
+                  data-copy="abhijithsomaraj6@gmail.com"
+                >
+                  Copy
+                </button>
+              </div>
+            </div>
+
+            <address class="contact__address">
+              Abhineetham, Peyad,<br />
+              Thiruvananthapuram, 695573
+            </address>
+
+            <div class="contact__footer-row">
+              <a href="#page-0" class="action-link action-link--dark magnetic">
+                <span>OPEN FOR COLLABS</span>
+                <svg class="link-arrow" viewBox="0 0 16 16" aria-hidden="true">
+                  <path d="M8 13V3M4 7l4-4 4 4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </a>
+              <span class="end-slate">FIN · 2026</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="media-box contact__photo reveal-curtain" data-parallax="-18">
+          <img
+            src="assets/images/contact-boat.jpg"
+            alt="Overhead black and white aerial photograph of a small sailboat on dark water"
+          />
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Cinema Theater Lightbox Modal -->
+  <div class="theater-modal" id="theaterModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="theaterTitle">
+    <div class="theater-backdrop" id="theaterBackdrop"></div>
+    <div class="theater-stage">
+      <header class="theater-header">
+        <div>
+          <span class="theater-kicker">SCREENING ROOM</span>
+          <span class="theater-title" id="theaterTitle">SHORT FILM</span>
+        </div>
+        <div class="theater-nav">
+          <button type="button" class="theater-btn" id="theaterPrev">← Prev</button>
+          <button type="button" class="theater-btn" id="theaterNext">Next →</button>
+          <button type="button" class="theater-btn theater-btn--close" id="theaterClose" aria-label="Close theater">Esc ✕</button>
+        </div>
+      </header>
+      <div class="theater-screen">
+        <video id="theaterVideo" controls playsinline></video>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
